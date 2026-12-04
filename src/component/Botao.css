@@ -1,0 +1,47 @@
+.botao {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.verde {
+    background: #24734f;
+    color: white;
+}
+
+.verde:hover {
+    background: #18583a;
+    transform: translateY(-2px);
+}
+
+.vermelho {
+    background: #dc5353;
+    color: white;
+}
+
+.vermelho:hover {
+    background: #b93636;
+}
+
+.cinza {
+    background: #e9ede9;
+    color: #405448;
+}
+
+.cinza:hover {
+    background: #dce5de;
+}
+
+.botao:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}

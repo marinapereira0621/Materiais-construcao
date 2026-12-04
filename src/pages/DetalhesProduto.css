@@ -1,0 +1,116 @@
+.detalhes-topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.detalhes-topo span {
+    color: #b08d50;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.detalhes-topo h1 {
+    color: #193e2b;
+    font-size: 28px;
+    margin-top: 9px;
+}
+
+.cartao-detalhes-produto {
+    background: white;
+    border-radius: 17px;
+    overflow: hidden;
+    max-width: 850px;
+    box-shadow: 0 5px 25px #183b260b;
+    border: 1px solid #e9eee8;
+}
+
+.detalhes-produto-capa {
+    background: linear-gradient(120deg, #17452f, #347b53);
+    color: white;
+    padding: 40px;
+    text-align: center;
+}
+
+.detalhes-produto-icone {
+    width: 100px;
+    height: 100px;
+    background: #ffffff18;
+    border: 1px solid #ffffff30;
+    border-radius: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 20px;
+    color: #e4d1a4;
+}
+
+.detalhes-produto-capa > span:first-of-type {
+    color: #d7c18e;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.detalhes-produto-capa h2 {
+    font-size: 28px;
+    margin: 12px 0;
+}
+
+.detalhes-categoria {
+    display: inline-block;
+    background: #ffffff20;
+    padding: 8px 16px;
+    border-radius: 30px;
+    font-size: 12px;
+}
+
+.detalhes-produto-informacoes {
+    padding: 30px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.informacao-item,
+.informacao-descricao {
+    padding: 15px;
+    background: #f6f8f5;
+    border-radius: 10px;
+}
+
+.informacao-item span,
+.informacao-descricao span {
+    display: block;
+    color: #89958c;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.informacao-item strong {
+    color: #244b32;
+    font-size: 17px;
+}
+
+.informacao-descricao {
+    grid-column: 1 / -1;
+}
+
+.informacao-descricao p {
+    color: #526257;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.detalhes-botoes {
+    grid-column: 1 / -1;
+}
+
+@media (max-width: 600px) {
+    .detalhes-produto-informacoes {
+        grid-template-columns: 1fr;
+    }
+}

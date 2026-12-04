@@ -1,0 +1,71 @@
+.menu-lateral {
+    width: 255px;
+    min-height: calc(100vh - 82px);
+    background: #1b4934;
+    padding: 30px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.menu-titulo {
+    color: #9db9a6;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    padding: 5px 12px 15px;
+}
+
+.menu-lateral a,
+.menu-lateral button {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    text-decoration: none;
+    color: #d8e6dc;
+    padding: 14px;
+    border-radius: 10px;
+    border: none;
+    background: transparent;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+    text-align: left;
+}
+
+.menu-lateral a:hover,
+.menu-lateral a.active {
+    background: #2b6849;
+    color: white;
+}
+
+.menu-rodape {
+    margin-top: auto;
+    border-top: 1px solid #426650;
+    padding-top: 20px;
+}
+
+.menu-loja {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #d9e9dd;
+    padding: 12px;
+    margin-bottom: 12px;
+}
+
+.menu-loja div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.menu-loja span {
+    font-size: 11px;
+    color: #a6c2ae;
+}
+
+.menu-lateral button:hover {
+    background: #9b3c3c;
+    color: white;
+}

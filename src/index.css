@@ -1,0 +1,46 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f3f6f1;
+}
+
+button {
+    cursor: pointer;
+}
+
+@media (max-width: 800px) {
+
+    .estrutura {
+        flex-direction: column;
+    }
+
+    .menu-lateral {
+        width: 100%;
+        min-height: auto;
+        flex-direction: row;
+        flex-wrap: wrap;
+        padding: 12px;
+    }
+
+    .menu-rodape {
+        margin-top: 0;
+        width: 100%;
+    }
+
+    .conteudo {
+        padding: 20px;
+    }
+
+    .cabecalho {
+        padding: 12px 18px;
+    }
+}

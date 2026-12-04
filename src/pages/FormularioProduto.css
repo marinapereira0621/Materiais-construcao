@@ -1,0 +1,133 @@
+.pagina-formulario-produto {
+    max-width: 850px;
+    margin: auto;
+}
+
+.formulario-topo {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    margin-bottom: 30px;
+}
+
+.formulario-icone {
+    width: 60px;
+    height: 60px;
+    background: #e1f0e6;
+    color: #26734f;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.formulario-icone.dourado {
+    background: #f5ecd9;
+    color: #ad8742;
+}
+
+.formulario-topo span {
+    color: #b08d50;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.formulario-topo h1 {
+    color: #193e2b;
+    font-size: 27px;
+    margin: 5px 0;
+}
+
+.formulario-topo p {
+    color: #89958c;
+    font-size: 13px;
+    margin: 0;
+}
+
+.formulario-produto {
+    background: white;
+    border: 1px solid #e7ede7;
+    padding: 35px;
+    border-radius: 16px;
+    box-shadow: 0 5px 25px #183b2608;
+}
+
+.titulo-secao-formulario {
+    color: #254c34;
+    font-size: 16px;
+    font-weight: 800;
+    border-bottom: 1px solid #edf0ec;
+    padding-bottom: 17px;
+    margin-bottom: 25px;
+}
+
+.formulario-produto .campo-texto textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #dce5dd;
+    border-radius: 10px;
+    background: #fbfdfb;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    outline: none;
+    resize: vertical;
+}
+
+.formulario-produto .campo-texto textarea:focus {
+    border-color: #27865b;
+    box-shadow: 0 0 0 3px #27865b18;
+}
+
+.formulario-produto .campo-texto textarea::placeholder {
+    color: #a5afa7;
+}
+
+.formulario-duas-colunas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.botoes-formulario-produto {
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+.alerta-erro,
+.alerta-sucesso {
+    padding: 14px;
+    border-radius: 9px;
+    margin-top: 15px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.alerta-erro {
+    background: #fce9e7;
+    color: #c33c3c;
+    border: 1px solid #f4ceca;
+}
+
+.alerta-sucesso {
+    background: #e6f4e9;
+    color: #26734f;
+    border: 1px solid #cce8d3;
+}
+
+@media (max-width: 600px) {
+    .formulario-duas-colunas {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .formulario-produto {
+        padding: 22px;
+    }
+
+    .formulario-topo h1 {
+        font-size: 22px;
+    }
+}

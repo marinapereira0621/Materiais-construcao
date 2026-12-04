@@ -1,0 +1,11 @@
+.estrutura {
+    display: flex;
+    min-height: calc(100vh - 82px);
+}
+
+.conteudo {
+    flex: 1;
+    min-width: 0;
+    padding: 35px;
+    background: #f3f6f1;
+}
