@@ -7,13 +7,11 @@
     padding: 0 35px;
     color: white;
 }
-
 .marca {
     display: flex;
     align-items: center;
     gap: 13px;
 }
-
 .marca-icone {
     width: 46px;
     height: 46px;
@@ -24,19 +22,16 @@
     align-items: center;
     justify-content: center;
 }
-
 .marca h2 {
     margin: 0;
     font-size: 22px;
     letter-spacing: 0.5px;
 }
-
 .marca span {
     font-size: 11px;
     color: #b9cfc0;
     letter-spacing: 1px;
 }
-
 .cabecalho-status {
     display: flex;
     align-items: center;
@@ -44,7 +39,6 @@
     font-size: 13px;
     color: #d4e4d8;
 }
-
 .bolinha-online {
     width: 9px;
     height: 9px;
