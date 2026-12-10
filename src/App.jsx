@@ -1,5 +1,3 @@
-
-jsx
 import { useEffect, useState } from 'react'
 import {
     BrowserRouter,
@@ -50,28 +48,34 @@ function App() {
                             : <Login />
                     }
                 />
-                <Route element={
-                    <RotaProtegida
-                        sessao={sessao}
-                        carregando={carregando}
-                    />
-                }>
+                <Route
+                    element={
+                        <RotaProtegida
+                            sessao={sessao}
+                            carregando={carregando}
+                        />
+                    }
+                >
                     <Route
                         path="/dashboard"
                         element={<Dashboard />}
                     />
+
                     <Route
                         path="/produtos"
                         element={<Produtos />}
                     />
+
                     <Route
                         path="/novo-produto"
                         element={<NovoProduto />}
                     />
+
                     <Route
                         path="/editar-produto/:id"
                         element={<EditarProduto />}
                     />
+
                     <Route
                         path="/detalhes-produto/:id"
                         element={<DetalhesProduto />}
@@ -87,4 +91,4 @@ function App() {
         </BrowserRouter>
     )
 }
-
+export default App
